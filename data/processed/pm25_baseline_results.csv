@@ -1,0 +1,2 @@
+target,model,category,split,samples,MAE,RMSE,R2
+PM2.5,Persistence,Baseline,Validation,2352,12.136054421768707,15.972606226282045,0.12435138996922246

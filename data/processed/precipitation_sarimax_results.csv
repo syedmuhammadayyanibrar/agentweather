@@ -1,0 +1,2 @@
+model,category,split,samples,MAE,RMSE,R2
+"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604,0.30730592623413966,1.2427407742504928,-0.048447468387778914

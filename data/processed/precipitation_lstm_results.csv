@@ -1,0 +1,2 @@
+target,model,category,split,samples,MAE,RMSE,R2
+Precipitation,LSTM,Deep Learning,Validation,2604,0.44728973507881165,1.1962471592629245,0.028534293174743652

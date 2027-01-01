@@ -3,4 +3,4 @@ Wind Direction,Ridge Regression,Classical ML,Validation,2604,50.70242363436882,6
 Wind Direction,Persistence,Baseline,Validation,2604,50.855606758832565,68.31751905725389
 Wind Direction,Random Forest,Classical ML,Validation,2604,51.3833856024521,67.1455232468853
 Wind Direction,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604,53.01186306145771,68.53330137920034
-Wind Direction,LSTM,Deep Learning,Validation,2604,114.52183849141345,125.63021552573399
+Wind Direction,LSTM,Deep Learning,Validation,2604,90.5836697064237,101.6874571379438

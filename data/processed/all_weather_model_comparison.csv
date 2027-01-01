@@ -1,0 +1,71 @@
+target,model,category,split,samples,MAE,RMSE,R2,source_file
+Humidity,Random Forest,Classical ML,Validation,2604.0,6.79380597378446,8.704492144829025,0.8477513657794499,all_weather_model_comparison
+Humidity,Persistence,Baseline,Validation,2604.0,7.052995391705069,9.303840278745744,0.826063381670296,all_weather_model_comparison
+Humidity,LSTM,Deep Learning,Validation,2604.0,7.211546421051025,9.036408848402571,0.8359190225601196,all_weather_model_comparison
+Humidity,Ridge Regression,Classical ML,Validation,2604.0,7.726277516937076,9.612365853863958,0.8143362516982531,all_weather_model_comparison
+Humidity,SARIMAX,Statistical,Validation,2604.0,12.072764358098839,14.367179395663044,0.5852278773671382,all_weather_model_comparison
+PM2.5,Ridge Regression,Classical ML,Validation,2352.0,11.23771060801746,14.375319233935635,0.29072722802114814,all_weather_model_comparison
+PM2.5,LSTM,Deep Learning,Validation,2352.0,11.460054592615894,14.5653880496186,0.2718473883585141,all_weather_model_comparison
+PM2.5,Random Forest,Classical ML,Validation,2352.0,11.980624633955037,15.077239819829044,0.21977119822201885,all_weather_model_comparison
+PM2.5,Persistence,Baseline,Validation,2352.0,12.136054421768707,15.972606226282045,0.12435138996922246,all_weather_model_comparison
+PM2.5,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2352.0,14.997466570426958,18.76113033247381,-0.2080816657692679,all_weather_model_comparison
+Precipitation,Persistence,Baseline,Validation,2604.0,0.4976958525345622,1.6246776827927039,-0.7919257470961514,all_weather_model_comparison
+Precipitation,Ridge Regression,Classical ML,Validation,2604.0,0.43466117515532066,1.1979096468294597,0.02583234767886322,all_weather_model_comparison
+Precipitation,Random Forest,Classical ML,Validation,2604.0,0.45793869402793563,1.2088616264216385,0.007938117275834267,all_weather_model_comparison
+Precipitation,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,0.30730592623413966,1.2427407742504928,-0.048447468387778914,all_weather_model_comparison
+Precipitation,LSTM,Deep Learning,Validation,2604.0,0.42374616861343384,1.1946161273667921,0.031181514263153076,all_weather_model_comparison
+Temperature,Persistence,Baseline,Validation,2604.0,1.5640552995391706,2.040643102150227,0.7504334745957324,all_weather_model_comparison
+Temperature,Ridge Regression,Classical ML,Validation,2604.0,1.5181157571453703,1.9322280538850172,0.7762469375127707,all_weather_model_comparison
+Temperature,Random Forest,Classical ML,Validation,2604.0,1.4969403999784663,1.9276913471988015,0.7772964102456899,all_weather_model_comparison
+Temperature,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2588.0,2.2584,2.8301,0.5211,all_weather_model_comparison
+Temperature,LSTM,Deep Learning,Validation,2604.0,1.5709885358810425,1.9972636458030666,0.760931134223938,all_weather_model_comparison
+UV Index,Random Forest,ML,validation,109.0,0.597,1.169,0.0167,all_weather_model_comparison
+UV Index,LSTM,DL,validation,103.0,0.6059062480926514,1.1658304601001759,-0.06041145324707031,all_weather_model_comparison
+UV Index,Ridge,ML,validation,109.0,0.61,1.2,-0.05,all_weather_model_comparison
+UV Index,SARIMAX,Statistical,validation,109.0,0.6852807,1.1950127,-0.0262985,all_weather_model_comparison
+UV Index,Persistence,Baseline,validation,109.0,0.7,1.4,-6.1,all_weather_model_comparison
+Wind Direction,Ridge Regression,Classical ML,Validation,2604.0,50.70242363436882,64.34479706635454,,all_weather_model_comparison
+Wind Direction,Persistence,Baseline,Validation,2604.0,50.855606758832565,68.31751905725389,,all_weather_model_comparison
+Wind Direction,Random Forest,Classical ML,Validation,2604.0,51.3833856024521,67.1455232468853,,all_weather_model_comparison
+Wind Direction,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,53.01186306145771,68.53330137920034,,all_weather_model_comparison
+Wind Direction,LSTM,Deep Learning,Validation,2604.0,114.52183849141345,125.63021552573399,,all_weather_model_comparison
+Wind Speed,Ridge Regression,Classical ML,Validation,2604.0,2.8775590678835172,3.519914797453937,0.09547306605679062,all_weather_model_comparison
+Wind Speed,Random Forest,Classical ML,Validation,2604.0,2.9471700360149695,3.613110192746383,0.04694137756674033,all_weather_model_comparison
+Wind Speed,LSTM,Deep Learning,Validation,2604.0,2.9696874618530273,3.6095456830246375,0.04882091283798218,all_weather_model_comparison
+Wind Speed,Persistence,Baseline,Validation,2604.0,3.613517665130568,4.619271891874293,-0.5577732879297717,all_weather_model_comparison
+Wind Speed,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,4.615847940241501,5.654794316818472,-1.3344835968845046,all_weather_model_comparison
+Humidity,Random Forest,Classical ML,Validation,2604.0,6.79380597378446,8.704492144829025,0.8477513657794499,humidity_model_comparison
+Humidity,Persistence,Baseline,Validation,2604.0,7.052995391705069,9.303840278745744,0.826063381670296,humidity_model_comparison
+Humidity,LSTM,Deep Learning,Validation,2604.0,7.181008338928223,9.203709841216671,0.8297871351242065,humidity_model_comparison
+Humidity,Ridge Regression,Classical ML,Validation,2604.0,7.726277516937076,9.612365853863958,0.8143362516982531,humidity_model_comparison
+Humidity,SARIMAX,Statistical,Validation,2604.0,12.072764358098839,14.367179395663044,0.5852278773671382,humidity_model_comparison
+PM2.5,Ridge Regression,Classical ML,Validation,2352.0,11.23771060801746,14.375319233935635,0.29072722802114814,pm25_model_comparison
+PM2.5,LSTM,Deep Learning,Validation,2352.0,11.563229198358497,14.584821718212531,0.26990303690492523,pm25_model_comparison
+PM2.5,Random Forest,Classical ML,Validation,2352.0,11.980624633955037,15.077239819829044,0.21977119822201885,pm25_model_comparison
+PM2.5,Persistence,Baseline,Validation,2352.0,12.136054421768707,15.972606226282045,0.12435138996922246,pm25_model_comparison
+PM2.5,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2352.0,14.997466570426958,18.76113033247381,-0.2080816657692679,pm25_model_comparison
+Precipitation,Persistence,Baseline,Validation,2604.0,0.4976958525345622,1.6246776827927039,-0.7919257470961514,precipitation_model_comparison
+Precipitation,Ridge Regression,Classical ML,Validation,2604.0,0.43466117515532066,1.1979096468294597,0.02583234767886322,precipitation_model_comparison
+Precipitation,Random Forest,Classical ML,Validation,2604.0,0.45793869402793563,1.2088616264216385,0.007938117275834267,precipitation_model_comparison
+Precipitation,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,0.30730592623413966,1.2427407742504928,-0.048447468387778914,precipitation_model_comparison
+Precipitation,LSTM,Deep Learning,Validation,2604.0,0.4081874191761017,1.1925362153222188,0.03455221652984619,precipitation_model_comparison
+Temperature,Persistence,Baseline,Validation,2604.0,1.5640552995391706,2.040643102150227,0.7504334745957324,temperature_model_comparison
+Temperature,Ridge Regression,Classical ML,Validation,2604.0,1.5181157571453703,1.9322280538850172,0.7762469375127707,temperature_model_comparison
+Temperature,Random Forest,Classical ML,Validation,2604.0,1.4969403999784663,1.9276913471988015,0.7772964102456899,temperature_model_comparison
+Temperature,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2588.0,2.2584,2.8301,0.5211,temperature_model_comparison
+Temperature,LSTM,Deep Learning,Validation,2604.0,1.5405054092407227,1.9508297059835968,0.7719180583953857,temperature_model_comparison
+UV Index,Random Forest,ML,validation,109.0,0.597,1.169,0.0167,uv_model_comparison
+UV Index,Ridge,ML,validation,109.0,0.61,1.2,-0.05,uv_model_comparison
+UV Index,SARIMAX,Statistical,validation,109.0,0.6852807,1.1950127,-0.0262985,uv_model_comparison
+UV Index,Persistence,Baseline,validation,109.0,0.7,1.4,-6.1,uv_model_comparison
+UV Index,LSTM,DL,validation,103.0,0.8650738596916199,1.2366070425221412,-0.06041145324707031,uv_model_comparison
+Wind Direction,Ridge Regression,Classical ML,Validation,2604.0,50.70242363436882,64.34479706635454,,wind_direction_model_comparison
+Wind Direction,Persistence,Baseline,Validation,2604.0,50.855606758832565,68.31751905725389,,wind_direction_model_comparison
+Wind Direction,Random Forest,Classical ML,Validation,2604.0,51.3833856024521,67.1455232468853,,wind_direction_model_comparison
+Wind Direction,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,53.01186306145771,68.53330137920034,,wind_direction_model_comparison
+Wind Direction,LSTM,Deep Learning,Validation,2604.0,90.5836697064237,101.6874571379438,,wind_direction_model_comparison
+Wind Speed,Ridge Regression,Classical ML,Validation,2604.0,2.8775590678835172,3.519914797453937,0.09547306605679062,wind_speed_model_comparison
+Wind Speed,LSTM,Deep Learning,Validation,2604.0,2.922888994216919,3.572854103600884,0.06806039810180664,wind_speed_model_comparison
+Wind Speed,Random Forest,Classical ML,Validation,2604.0,2.9471700360149695,3.613110192746383,0.04694137756674033,wind_speed_model_comparison
+Wind Speed,Persistence,Baseline,Validation,2604.0,3.613517665130568,4.619271891874293,-0.5577732879297717,wind_speed_model_comparison
+Wind Speed,"SARIMAX(1,0,1)x(1,0,0,24)",Statistical,Validation,2604.0,4.615847940241501,5.654794316818472,-1.3344835968845046,wind_speed_model_comparison

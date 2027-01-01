@@ -1,0 +1,7 @@
+target,model,category,split,samples,MAE,RMSE,R2,source_file
+Humidity,Random Forest,Classical ML,Validation,2604.0,6.79380597378446,8.704492144829025,0.8477513657794499,all_weather_model_comparison
+Temperature,Random Forest,Classical ML,Validation,2604.0,1.4969403999784663,1.9276913471988015,0.7772964102456899,all_weather_model_comparison
+UV Index,Random Forest,ML,validation,109.0,0.597,1.169,0.0167,all_weather_model_comparison
+Humidity,Random Forest,Classical ML,Validation,2604.0,6.79380597378446,8.704492144829025,0.8477513657794499,humidity_model_comparison
+Temperature,Random Forest,Classical ML,Validation,2604.0,1.4969403999784663,1.9276913471988015,0.7772964102456899,temperature_model_comparison
+UV Index,Random Forest,ML,validation,109.0,0.597,1.169,0.0167,uv_model_comparison

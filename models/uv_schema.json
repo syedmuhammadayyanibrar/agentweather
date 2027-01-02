@@ -1,0 +1,13 @@
+{
+    "target": "UV Index",
+    "model": "Random Forest",
+    "features": [
+        "uv_index_max",
+        "day",
+        "month",
+        "day_of_year",
+        "month_sin",
+        "month_cos"
+    ],
+    "feature_count": 6
+}

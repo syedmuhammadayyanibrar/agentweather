@@ -1,0 +1,20 @@
+{
+    "target": "precipitation",
+    "model": "SARIMAX",
+    "order": [
+        1,
+        0,
+        1
+    ],
+    "seasonal_order": [
+        1,
+        0,
+        0,
+        24
+    ],
+    "frequency": "h",
+    "training_observations": 12264,
+    "training_start": "2024-01-01 00:00:00",
+    "training_end": "2025-05-25 23:00:00",
+    "forecast_method": "forecast"
+}
